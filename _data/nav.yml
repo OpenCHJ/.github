@@ -27,6 +27,8 @@ ocx:
     url: /ocx-standard-xhtml-guide.html
   - title: 形態論情報データ
     url: /ocx-morph.html
+  - title: 解析指定ファイル
+    url: /ocx-def.html
   - title: 返り点変換ツール
     url: /kunten2ocx.html
 
