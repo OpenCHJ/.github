@@ -17,3 +17,8 @@ OpenCHJのための二つのXML文書定義を策定しています（ドラフ�
 ### [形態論情報データの形式](ocx-morph.md)
 
 - OCX 文書を形態素解析した結果（形態論情報データ）のファイル形式です。
+
+### [解析指定ファイル（def ファイル）の書き方](ocx-def.md)
+
+- XML 文書を形態素解析するときに、XML と一緒に用意する設定ファイル（どのタグが文の切れ目か、どの辞書を使うか、など）の書き方です。
+- OCX Standard 用の def ファイル: [xml2db_ocx-standard.def](sample/xml2db_ocx-standard.def)
