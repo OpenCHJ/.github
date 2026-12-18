@@ -654,8 +654,8 @@ OCX Standard は、形態素解析の制御を **2種類の範囲タグ**で表�
 | `Chusei-bungo` | 中世文語 | 中古〜中世 |
 | `Chuko-wabun` | 中古和文 | 中古 |
 | `Jodai` | 上代語 | 上代 |
-| `Waka` | 和歌 | 上代〜中古 |
-| `Kanbunkei` | 漢文系 | 中古 |
+| `Waka` | 和歌 | 上代〜近世 |
+| `Kanbunkei` | 漢文系 | 中古〜近世 |
 
 既定の辞書で解析したい範囲を、別の辞書を指定した `ocx:proc` の中で示す場合は、`dic="Gendai-written"`（または `dic="Gendai"`）を指定します。
 
