@@ -52,7 +52,6 @@
 ## OpenCHJ XML（OCX）文書定義の更新履歴
 
 ### 2026.12
-- [解析指定ファイル（def ファイル）の書き方](ocx-def.md) を公開
 - [OCX Standard v0.7β](ocx-standard.md) を公開（v0.6 からの変更点は [付録 E](ocx-standard.md#付録-e-v06-からの変更点)）。旧版は [OCX Standard v0.62β](ocx-standard_v06.md)
   - 返読・再読文字・補読・置き字を表す `ocx:del` と `ocx:ins` を追加（[12章](ocx-standard.md#12-返読再読補読置き字delins)）。これに伴い、12 章以降の章番号を一つずつ繰り下げ
   - v0.7 用の XSD・Schematron を `schema/ocx/standard/0.7/` に公開
