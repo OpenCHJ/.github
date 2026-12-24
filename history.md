@@ -10,8 +10,8 @@
 ### ver. 2026.12
 文部省『尋常小学理科書』・国文学研究資料館所蔵古典籍5作品を追加
 
-- [文部省『尋常小学理科書』 /総研大2025言語資源学演習Ⅰ](https://github.com/togiso/OpenCHJ-KokuteiRikaTextbooks) https://github.com/togiso/OpenCHJ-KokuteiRikaTextbooks
-- 国文学研究資料館所蔵古典籍5作品
+- [文部省『尋常小学理科書』（1910年 第5学年、1918年 第5・6学年）3冊 /総研大2025言語資源学演習Ⅰ](https://github.com/togiso/OpenCHJ-KokuteiRikaTextbooks) https://github.com/togiso/OpenCHJ-KokuteiRikaTextbooks
+- 国文学研究資料館所蔵古典籍5作品（[国書データベース](https://kokusho.nijl.ac.jp/)収録資料） /国文学研究資料館・国立国語研究所の共同研究
 
 ------
 
