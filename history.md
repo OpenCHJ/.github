@@ -7,6 +7,14 @@
 
 ## [OpenCHJ 中納言](https://chunagon.ninjal.ac.jp/open-chj/)の更新履歴
 
+### ver. 2026.12
+文部省『尋常小学理科書』・国文学研究資料館所蔵古典籍5作品を追加
+
+- [文部省『尋常小学理科書』 /総研大2025言語資源学演習Ⅰ](https://github.com/togiso/OpenCHJ-KokuteiRikaTextbooks) https://github.com/togiso/OpenCHJ-KokuteiRikaTextbooks
+- 国文学研究資料館所蔵古典籍5作品
+
+------
+
 ### ver. 2026.5
 虎寛本狂言集・上代歌謡（仏足石歌・歌経標式例歌）・青空文庫所収小説等13作品を追加
 
